@@ -1,2 +1,2 @@
 # crime-stoppers-dashboard
-Dashboard t
+Dashboard for analyzing the crime rate and potential causations/correlations between data. 

@@ -1,2 +1,2 @@
 # crime-stoppers-dashboard
-Dashboard for analyzing the crime rate and potential causations/correlations between data. 
+Dashboard for analyzing the Chicago crime rate and potential causations/correlations between data. 
